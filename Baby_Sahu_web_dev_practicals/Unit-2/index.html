@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- QUESTION: Online Event Registration Page -->
+<section class="question">
+  <h3>Practical 2 (Unit 2): Create an Online Event Registration Page</h3>
+  <ul>
+    <li>Add a heading and a short description of a college event.</li>
+    <li>Fields for name, email, phone number and date of birth.</li>
+    <li>Event category using radio buttons or dropdown.</li>
+    <li>Checkbox to accept terms and conditions.</li>
+    <li>Submit and Reset buttons.</li>
+    <li>Suitable input types, labels and required validation.</li>
+  </ul>
+</section>
+<main>
+  <h1>TechFest 2027 Registration</h1>
+  <p>A college technical festival with coding, web design and quiz competitions. Register below.</p>
+  <form action="#" method="get">
+    <label for="name">Participant Name</label>
+    <input type="text" id="name" name="name" required>
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+    <label for="phone">Phone Number (10 digits)</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" name="dob" required>
+    <label for="category">Event Category</label>
+    <select id="category" name="category" required>
+      <option value="">-- Select --</option>
+      <option>Coding Contest</option>
+      <option>Web Design</option>
+      <option>Technical Quiz</option>
+    </select>
+    <label class="check"><input type="checkbox" name="terms" required> I accept the terms and conditions</label>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+</main>
+</body>
+</html>
